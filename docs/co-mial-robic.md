@@ -31,3 +31,9 @@
 - Co ma się stać z licznikiem cykli po resecie w środku pracy lub przerwy.
 - Czy po zakończeniu pracy i przerwy powinien grać dźwięk.
 - Czy pomiar powinien uwzględniać czas, gdy okno aplikacji jest nieaktywne.
+
+## Porównanie z siedmioma zasadami
+
+Z pamięci udało się odtworzyć: domyślny czas 25 minut pracy i 5 minut przerwy, automatyczne przejście z pracy do przerwy, automatyczne przejście z przerwy z powrotem do pracy, przyciski Start/Pauza i Reset, licznik ukończonych cykli oraz możliwość zmiany długości sesji. Nie udało się odtworzyć jednej z siedmiu zasad w jednoznacznej postaci: zakresów zmiany długości czasu pracy i przerwy.
+
+Najciekawsza sytuacja, o której żadna z siedmiu zasad nie mówiła: Reset po odliczaniu przerwy kończy przerwę, zatrzymuje timer, zeruje ukończone cykle i natychmiast wraca do trybu pracy z pełnym czasem pracy. To jest decyzja modelu pozostawiona w kodzie, nie uzupełnienie wypowiedziane wcześniej w zasadach.
